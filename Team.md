@@ -42,6 +42,5 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 
 We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place.<br>
 We have A whatsApp Group related to the project.<br>
-In addition, We discuss development at our gitter channel.<br>
 We use Git tools for communication and for version control.<br>
 We discuss development at our [Gitter Chat room](https://gitter.im/jce-il/AgudaJce) and our whatsapp group chat.
