@@ -1,3 +1,3 @@
-Oops.. somthing wend wrong. 
+Oops.. somthing went wrong. 
 <br></br>
 Come back later. :)
