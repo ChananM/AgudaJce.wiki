@@ -1,0 +1,47 @@
+## Team members
+
+[![](https://avatars0.githubusercontent.com/u/19833937?s=120&v=4)](https://github.com/ChananM)   [![](https://avatars3.githubusercontent.com/u/37341622?s=120&v=4)](https://github.com/danielifshitz)   [![](https://avatars2.githubusercontent.com/u/31862441?s=120&v=4)](https://github.com/eliyahweinberg)   [![](https://avatars3.githubusercontent.com/u/37341260?s=120&v=4)](https://github.com/odeliaevgi)   [![](https://avatars0.githubusercontent.com/u/19833935?s=120&v=4)](https://github.com/liorva) 
+***
+
+## Dirversity
+
+<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 27 years old   
+<ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 26 years old  
+<ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old   
+<ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 25 years old   
+<ins>Kior Vaknin</ins> - Male, lives in Jerusalem, 25 years old  
+
+All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
+***
+
+## Client
+
+- Name: "Agudat Hastudentim" - The Student Union in Azrieli college of engineering.
+- Contact name: Lidor
+- Type: Organization
+***
+
+## Interested Parties
+
+Azrieli's Student Union and the students of the college.
+***
+
+## Our Standards
+
+We believe in full cooperation between our team members, with full equality and respect for everyone in our team. We believe that these values will maximize our capabilities as a group and will lead us to create a high quality product.
+***
+
+## Contributors Code Of Conduct
+
+As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.<br><br>
+We are committed to making participation in this project a harassment-free experience for everyone, regardless of level of experience, gender, gender identity and expression, sexual orientation, disability, personal appearance, body size, race, ethnicity, age, or religion.<br><br>
+Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.<br><br>
+***
+
+## Team communication
+
+We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place.<br>
+We have A whatsApp Group related to the project.<br>
+In addition, We discuss development at our gitter channel.<br>
+We use Git tools for communication and for version control.<br>
+We discuss development at our Gitter chat and our whatsapp group chat.
