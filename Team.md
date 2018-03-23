@@ -5,8 +5,8 @@
 
 ## Dirversity
 
-<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 27 years old   
-<ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 26 years old  
+<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old   
+<ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 27 years old  
 <ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old   
 <ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 25 years old   
 <ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old  
