@@ -17,8 +17,8 @@ All members of the team completed 12 years of study, with a full matriculation c
 ## Client
 
 - Name: "Agudat Hastudentim" - The Student Union in Azrieli college of engineering.
-- Contact name: Lidor
-- Type: Organization
+- Contact name: Lidor Zaken, Student Union VP
+- Type: Non-profit Organization
 ***
 
 ## Interested Parties
