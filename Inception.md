@@ -1,45 +1,48 @@
-# Process:
-We use a hybrid of waterfall and Scrum processes.
+## Process:
+We use the Agile software development methodology for continuous integration and high product flexibility.
 
-# Initial Feature List:
-need to change
+## Initial Feature List:
 
-Main page with push updates from the Student Association,
-Page with questions and answers,
-Page with photos,
-General information for students.
-
-
-# Initial Planning
-need to change
-
-Application design
-Connect the application to the database and to facebook,
-Create an interface for the admin to update data.
+- Main page with push updates from the Student Association
+- Page with questions and answers
+- Page with organization events photos from Facebook
+- General information for students
 
 
-# Risk Management
+## Initial Planning
+
+- Application design
+- Connect the application to the organization database and to Facebook
+- Create an administrator interface for the organization to update data
+
+
+## Risk Management
 
 |   Risk  | Severity  | Response  |
 |---------|-----------|-----------|         
-| Disagreement among team members        |  Medium         |  Set a meeting and give suggestions for and against any idea while accepting the idea of the other         |
-| Design issues        |   High        |   Bring a designer not from the team        |
-| Lack of time in submitting the project        |   High        |   Be realistic in the requirements and planning the time in advance in the team        |
-| Call for Miluim        |  Medium       |   Division of tasks among the rest of the team members       |
-| Lack of knowledge of how to adapt Angular to Android and IOS        |   High        |   Doctor Google
+| Disagreement among team members        |  Medium         |  Set a meeting and give suggestions for and against any idea while accepting the ideas of the other         |
+| Design issues        |   High        |   Outsource the application designer position        |
+| Lack of time in submitting the project        |   High        |   Be realistic in regarding to the project requirements and plan ahead the development process        |
+| Veteran duty        |  Medium       |   Devide tasks among the rest of the team members       |
+| Lack of profesional knowledge        |   High        |   Research Angular and WebView tools and consult the course stuff for assistance         |
 
-# Tools
-Angular
+## Tools
 
+VS Code IDE with Angular framework and iOS and Android WebView services.
 
-# Deployment
-Google Fiarebase
+## Deployment
 
-# Version Control
+Product deployment will be handled with the Google Fiarebase infrastructure.
+
+## Version Control
+
 GitHub system.
 
-# Coding Convention
-need to change
+## Coding Convention
 
-# Initial Architecture
+- Always use tabs over spaces
+- function brackets open in the same line as the function
+- Efficiency over line count 
+
+## Initial Architecture
 ![capture](https://user-images.githubusercontent.com/37341622/37865235-a6729526-2f8a-11e8-8837-a7800b31a697.PNG)
