@@ -1,1 +1,1 @@
-**© Copyright 2018 TeamAwesome | Privacy**
+**© Copyright 2018 TeamAwesome | [Privacy](https://en.wikipedia.org/wiki/Non)**
