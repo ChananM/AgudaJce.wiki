@@ -9,7 +9,6 @@ We use the Agile software development methodology for continuous integration and
 - Page with organization events photos from Facebook
 - General information for students
 - Designated pages for each of the association departments
-- Administrator web application interface
 
 ## Initial Planning
 
