@@ -44,3 +44,6 @@ We discuss our development on Weekly meetings, on the meetings we are setting go
 We have A whatsApp Group related to the project.<br>
 We use Git tools for communication and for version control.<br>
 We discuss development at our [Gitter Chat room](https://gitter.im/jce-il/AgudaJce) and our whatsapp group chat.
+
+## Team variance
+
