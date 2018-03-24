@@ -47,4 +47,4 @@ GitHub system.
 - Efficiency over line count 
 
 ## Initial Architecture
-![capture](https://user-images.githubusercontent.com/37341622/37865235-a6729526-2f8a-11e8-8837-a7800b31a697.PNG)
+![capture2](https://user-images.githubusercontent.com/37341622/37867715-5e62837c-2fad-11e8-8c76-b20bfde358a4.PNG)
