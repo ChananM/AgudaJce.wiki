@@ -7,6 +7,7 @@
 
 <ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old .
 Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. 
+
 <ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 27 years old  
 <ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old   
 <ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old   
