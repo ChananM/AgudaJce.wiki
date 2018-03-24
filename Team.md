@@ -9,7 +9,7 @@
 Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. 
 
 <ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 27 years old.
-single,in my spare time I like to listen to music, cook and sleep.
+Single. In her spare time she likes to listen to music, cook delicious food and enjoy the sweet pleasure of sleep.
 
 
 <ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old.
