@@ -5,21 +5,21 @@
 
 ## Team Dirversity
 
-<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old .
+<ins>[Eliyah Weinberg](https://github.com/eliyahweinberg)</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old .
 Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. 
 
-<ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 27 years old.
+<ins>[Odelia Ivginehaz](https://github.com/odeliaevgi)</ins> - Female, lives in Jerusalem, 27 years old.
 Single. In her spare time she likes to listen to music, cook delicious food and enjoy the sweet pleasure of sleep.
 
 
-<ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old.
+<ins>[Chanan Merari](https://github.com/ChananM)</ins> - Male, lives in Efrat - Gush Etzion, 26 years old.
 A long time software development enthusiast aspiring for the best software products as possible. In his free time he likes to draw comics and play the guitar, works as an Automation Engineer at Ex-Libris corp in Jerusalem.
  
-<ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old.
+<ins>[Daniel Lifshitz](https://github.com/danielifshitz)</ins> - Male, lives in Jerusalem, 26 years old.
 He studied electronics but decided to switch to software.
 now work at Intel as DevOps Engineer in Linux wifi drivers department.
 
-<ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old. Enjoys watching soccer games of Beitar Jerusalem and Manchester United. A fan of Marvel and DC comic and cinematic universes.
+<ins>[Lior Vaknin](https://github.com/liorva)</ins> - Male, lives in Jerusalem, 25 years old. Enjoys watching soccer games of Beitar Jerusalem and Manchester United. A fan of Marvel and DC comic and cinematic universes.
 
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 ***
