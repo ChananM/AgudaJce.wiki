@@ -10,7 +10,7 @@ Page with photos
 General information for students
 
 
-Initial Planning
+# Initial Planning
 need to change
 
 Application design
@@ -18,24 +18,30 @@ Connect the application to the database and to facebook
 Create an interface for the admin to update data
 
 
-Risk Management
+# Risk Management
 
 |   Risk  | Severity  | Response  |
 |---------|-----------|-----------|         
 | Disagreement among team members        |  Medium         |  Set a meeting and give suggestions for and against any idea while accepting the idea of the other         |
 | Design issues        |   High        |   Bring a designer not from the team        |
+| Lack of time in submitting the project        |   High        |   Be realistic in the requirements and planning the time in advance in the team        |
+| Call for Miluim        |  Medium       |   Division of tasks among the rest of the team members       |
+| Lack of knowledge of how to adapt Angular to Android and IOS        |   High        |   Doctor Google
 
-Tools
+# Tools
 need to change
 
-Deployment
-We deploy are code using Google Fiarebase
+Angular
 
-Version Control
-We maintain our code using GitHub system.
 
-Coding Convention
-We will use the OO coding style like in Java.
+# Deployment
+Google Fiarebase
 
-Initial Architecture
+# Version Control
+GitHub system.
+
+# Coding Convention
+need to change
+
+# Initial Architecture
 need to change
