@@ -5,7 +5,8 @@
 
 ## Dirversity
 
-<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old   
+<ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old .
+Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. 
 <ins>Odelia Ivginehaz</ins> - Female, lives in Jerusalem, 27 years old  
 <ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old   
 <ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old   
@@ -44,6 +45,3 @@ We discuss our development on Weekly meetings, on the meetings we are setting go
 We have A whatsApp Group related to the project.<br>
 We use Git tools for communication and for version control.<br>
 We discuss development at our [Gitter Chat room](https://gitter.im/jce-il/AgudaJce) and our whatsapp group chat.
-
-## Team variance
-<ins>Eliyah Weinberg</ins> - Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. Married with child.
