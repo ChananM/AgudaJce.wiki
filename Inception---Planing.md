@@ -45,4 +45,3 @@ need to change
 
 # Initial Architecture
 need to change
-![](https://imgur.com/a/KbEBQ)
