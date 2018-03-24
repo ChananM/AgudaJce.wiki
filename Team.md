@@ -17,7 +17,7 @@ A long time software development enthusiast aspiring for the best software produ
  
 <ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old.
 He studied electronics but decided to switch to software.
-now work at Intel as DevOps in Linux wifi drivers department.
+now work at Intel as DevOps Engineer in Linux wifi drivers department.
 
 <ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old. Enjoys watching soccer games of Beitar Jerusalem and Manchester United. A fan of Marvel and DC comic and cinematic universes.
 
