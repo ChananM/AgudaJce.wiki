@@ -15,7 +15,7 @@ A long time software development enthusiast aspiring for the best software produ
  
 <ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old
 
-<ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old  
+<ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old. The only one in the team that enjoy watching soccer games.
 
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
 ***
