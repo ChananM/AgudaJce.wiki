@@ -45,3 +45,4 @@ need to change
 
 # Initial Architecture
 need to change
+![capture](https://user-images.githubusercontent.com/37341622/37865235-a6729526-2f8a-11e8-8837-a7800b31a697.PNG)
