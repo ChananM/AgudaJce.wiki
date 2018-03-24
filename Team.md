@@ -46,4 +46,4 @@ We use Git tools for communication and for version control.<br>
 We discuss development at our [Gitter Chat room](https://gitter.im/jce-il/AgudaJce) and our whatsapp group chat.
 
 ## Team variance
-
+<ins>Eliyah Weinberg</ins> - Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. Married with child.
