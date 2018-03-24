@@ -13,7 +13,8 @@ Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and de
 <ins>Chanan Merari</ins> - Male, lives in Efrat - Gush Etzion, 26 years old.
 A long time software development enthusiast aspiring for the best software products as possible. In his free time he likes to draw comics and play the guitar, works as an Automation Engineer at Ex-Libris corp in Jerusalem.
  
-<ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old   
+<ins>Daniel Lifshitz</ins> - Male, lives in Jerusalem, 26 years old
+
 <ins>Lior Vaknin</ins> - Male, lives in Jerusalem, 25 years old  
 
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in software engineering third year.
