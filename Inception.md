@@ -8,6 +8,8 @@ We use the Agile software development methodology for continuous integration and
 - Page with organization events photos from Facebook
 - General information for students
 
+![capture1](https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG)
+
 
 ## Initial Planning
 
