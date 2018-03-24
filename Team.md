@@ -3,7 +3,7 @@
 [![](https://avatars0.githubusercontent.com/u/19833937?s=120&v=4)](https://github.com/ChananM)   [![](https://avatars3.githubusercontent.com/u/37341622?s=120&v=4)](https://github.com/danielifshitz)   [![](https://avatars2.githubusercontent.com/u/31862441?s=120&v=4)](https://github.com/eliyahweinberg)   [![](https://avatars3.githubusercontent.com/u/37341260?s=120&v=4)](https://github.com/odeliaevgi)   [![](https://avatars0.githubusercontent.com/u/19833935?s=120&v=4)](https://github.com/liorva) 
 ***
 
-## Dirversity
+## Team Dirversity
 
 <ins>Eliyah Weinberg</ins> - Male, Married, lives in Efrat - Gush Etzion, 28 years old .
 Made aliyah from Ukraine with NAALE project. Studied B.Sw. in Social Work and decided  to pursue his passion for software development. 
