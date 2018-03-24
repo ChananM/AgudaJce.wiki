@@ -2,21 +2,22 @@
 We use the Agile software development methodology for continuous integration and high product flexibility.
 
 ## Initial Feature List:
+<a href="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG"><img align="right" src="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG" width="200" height="400"/></a>
 
 - Main page with push updates from the Student Association
 - Page with questions and answers
 - Page with organization events photos from Facebook
 - General information for students
-
-![capture1](https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG)
-
+- Designated pages for each of the association departments
+- Administrator web application interface
 
 ## Initial Planning
 
-- Application design
+- Application design as described in the diagram here
 - Connect the application to the organization database and to Facebook
 - Create an administrator interface for the organization to update data
-
+- Establish bi-weekly meetings with the organiztion
+- Interface with Facebook API services
 
 ## Risk Management
 
