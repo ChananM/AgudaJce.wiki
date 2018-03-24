@@ -1,7 +1,11 @@
-## Process:
-We use the Agile software development methodology for continuous integration and high product flexibility.
+## Process
+We use the [Agile](https://en.wikipedia.org/wiki/Agile_software_development) software development methodology for continuous integration and high product flexibility.
 
-## Initial Feature List:
+We also use the [Kanban](https://github.com/ChananM/AgudaJce/projects) board to organize and manage the project tasks.
+
+We handle the project [issues](https://github.com/ChananM/AgudaJce/issues) in the built in system GitHub offers.
+
+## Initial Feature List
 <a href="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG"><img align="right" src="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG" width="200" height="400"/></a>
 
 - Main page with push updates from the Student Association
@@ -12,10 +16,10 @@ We use the Agile software development methodology for continuous integration and
 
 ## Initial Planning
 
+- Establish bi-weekly meetings with the organiztion
 - Application design as described in the diagram here
 - Connect the application to the organization database and to Facebook
 - Create an administrator interface for the organization to update data
-- Establish bi-weekly meetings with the organiztion
 - Interface with Facebook API services
 
 ## Risk Management
