@@ -1,6 +1,6 @@
 # SRS - Software Requirements Specification
 ### Prototype & Risk Status
-### SRS-Review-Summary
+### [SRS-Review-Summary](https://github.com/ChananM/AgudaJce/wiki/SRS-Review-Summary)
 
 ## Optional: SRS External Document:
 link
