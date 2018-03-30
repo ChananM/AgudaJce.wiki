@@ -26,15 +26,18 @@ We handle the project [issues](https://github.com/ChananM/AgudaJce/issues) in th
 
 |   Risk  | Severity  | Response  |
 |---------|-----------|-----------|         
-| Disagreement among team members        |  Medium         |  Set a meeting and give suggestions for and against any idea while accepting the ideas of the other         |
-| Design issues        |   High        |   Outsource the application designer position        |
-| Lack of time in submitting the project        |   High        |   Be realistic in regarding to the project requirements and plan ahead the development process        |
-| Veteran duty        |  Medium       |   Devide tasks among the rest of the team members       |
-| Lack of profesional knowledge        |   High        |   Research Angular and WebView tools and consult the course stuff for assistance         |
+|Disagreement among team members|Medium|Set a meeting and give suggestions for and against any idea while accepting the ideas of the other|
+|Design issues|High|Outsource the application designer position|
+|Lack of time|High|Be realistic in regarding to the project requirements and plan ahead the development process|
+|Veteran duty|Medium|Divide tasks among the rest of the team members|
+|Lack of proffesional knowledge|High|Research Angular, Cordova and WebView tools and consult the course stuff for assistance|
+|Server availability|High|Suggest the organization to pay for Firebase services or rent a server of their own|
+|Client's Resources shortage|Low|Build the product with the sufficient infrastructure for future development|
+|Cordova limited functionallity|High|Research push notification and API solutions for Angular mobile integration|
 
 ## Tools
 
-VS Code IDE with Angular framework and iOS and Android WebView services.
+VS Code IDE with Angular framework and Cordova build tools in addition to iOS and Android WebView services. 
 
 ## Deployment
 
@@ -51,4 +54,4 @@ GitHub system.
 - Efficiency over line count 
 
 ## Initial Architecture
-![capture2](https://user-images.githubusercontent.com/37341622/37867715-5e62837c-2fad-11e8-8c76-b20bfde358a4.PNG)
+![App Structure](https://user-images.githubusercontent.com/19833937/38139251-5042479e-3437-11e8-8123-7f53510066a0.JPG)
