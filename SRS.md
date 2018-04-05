@@ -6,7 +6,7 @@ A download link for the document can be found [here](https://github.com/ChananM/
 
 ## Prototype and risks
 
-As part of the SRS step in developing the product, a prototype of the application has been built as you can see in our [live deployment](https://agudajce-2018.firebaseapp.com/)
+As part of the SRS step in developing the product, a prototype of the application has been built as can be seen in our [live deployment](https://agudajce-2018.firebaseapp.com/)
 
 When developing the prototype we recognized several risks that were handled or were considered at the first stages of development.
 
