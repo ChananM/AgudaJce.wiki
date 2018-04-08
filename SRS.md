@@ -22,4 +22,20 @@ When developing the prototype we recognized several risks that were handled or w
 
 ## Review and Summary
  
-For further information please visit our [SRS Review Summary](https://github.com/ChananM/AgudaJce/wiki/SRS-Review-Summary) page.
+### Problems that came up with the SRS itself.
+
+| # |      Issue      | Resolution |
+|---|-----------------| ---------- |
+| 1 | Admin panel design | Admin panel design was set as a low priority due to time consumption and for the minimal need of it to be ascetic |
+| 2 | Facebook integration | Facebook was realized as a player in the use case stories and API authentication were considered as an obstacle reaching the end gall |
+| 3 | DB place as a player | DB was rejected as a player due to it's minimal part of passing data between the admin panel and the application |
+| 4 | Google Calendar place as a player | Google calendar place in the use case story was considered wrong due to Caldav and Webcal protocols providing a much simple solution for private mail integration |
+
+Tasks following the SRS review
+
+| Task | Assign To | Status |
+|------|-----------|--------|
+| Integrate Webcal and Caldav protocols | [Eliyah Weinberg](https://github.com/eliyahweinberg) | Planned |
+| Integrate Facebook API | [Daniel Lifshitz](https://github.com/danielifshitz) | Planned |
+| Create admin panel prototype | [Chanan Merari](https://github.com/ChananM) | Planned |
+| Write SDS Document | [Odelia Evgi](https://github.com/odeliaevgi) | In Progress |
