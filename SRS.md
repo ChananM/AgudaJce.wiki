@@ -31,7 +31,7 @@ When developing the prototype we recognized several risks that were handled or w
 | 3 | DB place as a player | DB was rejected as a player due to it's minimal part of passing data between the admin panel and the application |
 | 4 | Google Calendar place as a player | Google calendar place in the use case story was considered wrong due to Caldav and Webcal protocols providing a much simple solution for private mail integration |
 
-Tasks following the SRS review
+### Tasks following the SRS review
 
 | Task | Assign To | Status |
 |------|-----------|--------|
