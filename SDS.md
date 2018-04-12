@@ -6,9 +6,9 @@
 
 ### Related Documentation
 
-### Risk Management
-* user manual
-* sds
+* [Risk Management](../../wiki/Inception##risk-management)
+* User Manual
+* SDS
 * SDS Review Summary
 
 ## UML Modeling
