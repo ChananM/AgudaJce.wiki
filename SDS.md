@@ -8,8 +8,7 @@
 
 * [Risk Management](../../AgudaJce/wiki/Inception#risk-management)
 * [User Manual](../../wiki/user-manual)
-* SDS
-* SDS Review Summary
+* [SDS](../../wiki/SDS)
 
 ## UML Modeling
 
