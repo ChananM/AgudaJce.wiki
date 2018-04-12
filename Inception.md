@@ -24,16 +24,16 @@ We handle the project [issues](https://github.com/ChananM/AgudaJce/issues) in th
 
 ## Risk Management
 
-|   Risk  | Severity  | Response  |
-|---------|-----------|-----------|         
-|Disagreement among team members|Medium|Set a meeting and give suggestions for and against any idea while accepting the ideas of the other|
-|Design issues|High|Outsource the application designer position|
-|Lack of time|High|Be realistic in regarding to the project requirements and plan ahead the development process|
-|Veteran duty|Medium|Divide tasks among the rest of the team members|
-|Lack of proffesional knowledge|High|Research Angular, Cordova and WebView tools and consult the course stuff for assistance|
-|Server availability|High|Suggest the organization to pay for Firebase services or rent a server of their own|
-|Client's Resources shortage|Low|Build the product with the sufficient infrastructure for future development|
-|Cordova limited functionallity|High|Research push notification and API solutions for Angular mobile integration|
+|   Risk  | Severity  | Likely to occur  | Response  |
+|---------|-----------|------------------|-----------|         
+|Disagreement among team members|Medium||Set a meeting and give suggestions for and against any idea while accepting the ideas of the other|
+|Design issues|High||Outsource the application designer position|
+|Lack of time|High||Be realistic in regarding to the project requirements and plan ahead the development process|
+|Veteran duty|Medium||Divide tasks among the rest of the team members|
+|Lack of proffesional knowledge|High||Research Angular, Cordova and WebView tools and consult the course stuff for assistance|
+|Server availability|High||Suggest the organization to pay for Firebase services or rent a server of their own|
+|Client's Resources shortage|Low||Build the product with the sufficient infrastructure for future development|
+|Cordova limited functionallity|High||Research push notification and API solutions for Angular mobile integration|
 
 ## Tools
 
