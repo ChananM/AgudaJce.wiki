@@ -37,7 +37,8 @@ We handle the project [issues](https://github.com/ChananM/AgudaJce/issues) in th
 
 ## Tools
 
-VS Code IDE with Angular framework and Cordova build tools in addition to iOS and Android WebView services. 
+VS Code IDE with Angular and Ionic framework in addition to iOS and Android WebView services. 
+Native iOS and android adaptation with Ionic build tools.
 
 ## Deployment
 
