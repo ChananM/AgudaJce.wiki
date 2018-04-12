@@ -1,10 +1,10 @@
-##SDS - Software Design Specification
+## SDS - Software Design Specification
+ 
+# Introduction Document Goals
 
-#Introduction Document Goals
+# Main Product Features & Capabilities
 
-#Main Product Features & Capabilities
-
-#Related Documentation
+# Related Documentation
 
 #Risk Management
 * user manual
@@ -14,18 +14,18 @@
 
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-#Deployment Diagrams
+# Deployment Diagrams
 
-#CRC Cards & Class Diagrams
+# CRC Cards & Class Diagrams
 
-#Behaviour : Sequence and/or State Diagrams
+# Behaviour : Sequence and/or State Diagrams
 
-#Persistence
+# Persistence
 
-#Non-functional Requirements
+# Non-functional Requirements
 
-#Security
+# Security
 
-#Initial Test Plan (optional)
+# Initial Test Plan (optional)
 
-#Wireframes
+# Wireframes
