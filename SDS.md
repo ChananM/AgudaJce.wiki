@@ -6,8 +6,8 @@
 
 ### Related Documentation
 
-* [Risk Management](../../wiki/Inception#risk-management)
-* User Manual
+* [Risk Management](../../AgudaJce/wiki/Inception#risk-management)
+* [User Manual](../../wiki/user-manual)
 * SDS
 * SDS Review Summary
 
