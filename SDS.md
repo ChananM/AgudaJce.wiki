@@ -73,6 +73,12 @@ The diagram shows the basic idea for the application. Please refer to the follow
 ## Data and general design
 
 ### Persistence
+- The application's data and and items will be stored in a database placed at firebase.
+- When the device is connected the data base synchronizes the local data changes in real time.
+- The files that going to manage that:
+  - firebaseCloudFuncs (for admin)
+  - fcmProvider (for notifications)
+  - dbProvider (for data sync in real-time)
 
 ### Non-functional Requirements
 
