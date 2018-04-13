@@ -71,6 +71,13 @@ The diagram shows the basic idea for the application. Please refer to the follow
 
 ### State Chart
 
+![State Diagram](https://user-images.githubusercontent.com/37341622/38747233-e1b220f2-3f52-11e8-8185-65f19ecc90b6.jpg)
+<br>
+
+The diagram show what the user can do in the app:
+- use the app as admin and edit the data
+- use at normal user and get data and notifications
+ 
 ## Persistence
 
 - The application's data and and items will be stored in a database placed at firebase.
