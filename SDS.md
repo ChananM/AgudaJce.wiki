@@ -62,7 +62,8 @@ The diagram shows the basic idea for the application deployment. Please refer to
 
 ### Class Diagram
 
-<img src="https://user-images.githubusercontent.com/19833935/38726946-4c3d7aaa-3f14-11e8-8615-2964e092ee31.png"/><br>
+![Class diagram](https://user-images.githubusercontent.com/19833937/38739540-e9f39954-3f3d-11e8-9651-0127aedc7afd.png)
+<br>
 
 The diagram shows the basic idea for the application. Please refer to the following notes:
 - All pages connected to firebase that holds the data for them.
