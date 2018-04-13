@@ -62,7 +62,7 @@ The diagram shows the basic idea for the application deployment. Please refer to
 
 ### Class Diagram
 
-<img src="https://user-images.githubusercontent.com/19833935/38726946-4c3d7aaa-3f14-11e8-8615-2964e092ee31.png" width="850" height="500" />
+<img src="https://user-images.githubusercontent.com/19833935/38726946-4c3d7aaa-3f14-11e8-8615-2964e092ee31.png" />
 
 ### State Chart
 
