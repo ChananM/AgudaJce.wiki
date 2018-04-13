@@ -85,5 +85,3 @@ The diagram shows the basic idea for the application. Please refer to the follow
 ### Security
 
 ### Initial Test Plan (optional)
-
-### Wireframes
