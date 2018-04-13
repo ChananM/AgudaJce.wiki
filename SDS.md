@@ -63,6 +63,10 @@ The diagram shows the basic idea for the application deployment. Please refer to
 ### Class Diagram
 
 <img src="https://user-images.githubusercontent.com/19833935/38726946-4c3d7aaa-3f14-11e8-8615-2964e092ee31.png" />
+<br>
+The diagram shows the basic idea for the application. Please refer to the following notes:
+- All pages connected to firebase that holds the data for them.
+- Firebase is also the "connector" between the admin area and the other pages.
 
 ### State Chart
 
