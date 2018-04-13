@@ -40,7 +40,29 @@ The diagram shows the basic idea for the application deployment. Please refer to
 - Webcal is used for mail synchronization and Facebook API is used for the application gallery
 - Data integration, although mostly minimal, will be handled on the server side
 
-### CRC Cards & Class Diagrams
+### CRC Cards
+
+#### Admin
+|Responsibilities|Collaborators|
+|-|-|
+|Send notification|Firebase|
+|Add new data|Firebase|       
+
+#### Home
+|Responsibilities|Collaborators|
+|-|-|
+|Show stories to clinets|Firebase|
+|Show single story on demand|Story|  
+
+#### App
+|Responsibilities|Collaborators|
+|-|-|
+|Verify Admin login|Firebase|
+|Navigate between pages|Home, Gallery, Calendar, Info|  
+
+### Class Diagram
+
+<img src="https://user-images.githubusercontent.com/19833935/38726946-4c3d7aaa-3f14-11e8-8615-2964e092ee31.png" width="850" height="500" />
 
 ### State Chart
 
