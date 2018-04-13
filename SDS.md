@@ -76,7 +76,7 @@ The diagram shows the basic idea for the application. Please refer to the follow
 
 The diagram show what the user can do in the app:
 - use the app as admin and edit the data
-- use at normal user and get data and notifications
+- use as normal user to get data and notifications
  
 ## Persistence
 
