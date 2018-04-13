@@ -71,9 +71,8 @@ The diagram shows the basic idea for the application. Please refer to the follow
 
 ### State Chart
 
-## Data and general design
+## Persistence
 
-### Persistence
 - The application's data and and items will be stored in a database placed at firebase.
 - When the device is connected the data base synchronizes the local data changes in real time.
 - The files that going to manage that:
@@ -81,11 +80,11 @@ The diagram shows the basic idea for the application. Please refer to the follow
   - fcmProvider (for notifications)
   - dbProvider (for data sync in real-time)
 
-### Non-functional Requirements
+## Non-functional Requirements
 
-### Security
+## Risk Managment
 
-### Initial Test Plan (optional)
+## Initial Test Plan (optional)
 1.Unit Tests:
 -push updates:
 Updates will be uploaded to the app and we'll check for Push notifications across all devices. 
