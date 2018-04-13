@@ -71,8 +71,7 @@ The diagram shows the basic idea for the application. Please refer to the follow
 
 ### State Chart
 
-![State Diagram](https://user-images.githubusercontent.com/37341622/38747233-e1b220f2-3f52-11e8-8185-65f19ecc90b6.jpg)
-<br>
+![State Chart](https://user-images.githubusercontent.com/37341622/38747720-6db2cfa6-3f54-11e8-9499-4f0d5cf257ab.jpg)
 
 The diagram show what the user can do in the app:
 - use the app as admin and edit the data
