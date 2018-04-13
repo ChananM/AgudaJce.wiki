@@ -86,21 +86,21 @@ The diagram shows the basic idea for the application. Please refer to the follow
 
 ## Initial Test Plan 
 1. Unit Tests:
-- push updates:
+  - push updates:
 Updates will be uploaded to the app and we'll check for Push notifications across all devices. 
 The test will be a manual check by one of the team members.
 The test frequency will be performed after any code changes and updates to the operating system.
-- Automatic answer matching to questions:
+  - Automatic answer matching to questions:
 Enter different questions and check that the system finds correct answers.
 Development of an automated test that feeds random questions from a database of questions and checking the correctness of the answers.
 The test frequency will be done after each relevant code change.
 
 2. Integration Testing:
-- Calendar:
+  - Calendar:
 Check that the event was added to the student's personal calendar.
 Manual review that adds an event to the app and checks that the event has been added to the different calendars.
 The test frequency will be done after each code relevant change and software updates.
-- Gallery:
+  - Gallery:
 Checking the synchronization between the gallery of the Aguda on Facebook and the gallery in the application.
 A manual check to see if there was syncing after each album upload.
 The test frequency will be done after each relevant code change.
