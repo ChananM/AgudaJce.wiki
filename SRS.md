@@ -1,4 +1,4 @@
-## SRS - Software Requirements Specification
+## Software Requirements Specification
 
 Our SRS document is handled as an external document and is managed [in the repository](https://github.com/ChananM/AgudaJce/blob/master/Documents/SRS.docx).
 
