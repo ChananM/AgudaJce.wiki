@@ -92,7 +92,7 @@ The diagram show what the user can do in the app:
 
 ### Risk management
 
-The updated risk table can be found [here](../Inception#risk-management)
+The updated risk table can be found [here](https://github.com/ChananM/AgudaJce/wiki/Inception#risk-management)
 
 ### Initial Test Plan
 
