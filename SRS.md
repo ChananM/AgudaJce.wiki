@@ -37,5 +37,5 @@ When developing the prototype we recognized several risks that were handled or w
 |------|-----------|--------|
 | Integrate Webcal and Caldav protocols | [Eliyah Weinberg](https://github.com/eliyahweinberg) | Planned |
 | Integrate Facebook API | [Daniel Lifshitz](https://github.com/danielifshitz) | Planned |
-| Create admin panel prototype | [Chanan Merari](https://github.com/ChananM) | Planned |
-| Write SDS Document | [Odelia Evgi](https://github.com/odeliaevgi) | In Progress |
+| Create admin panel prototype | [Lior Vaknin](https://github.com/liorva) | [Done](https://agudajce-2018.firebaseapp.com/#/adminpanel)|
+| Write SDS Document | [Odelia Evgi](https://github.com/odeliaevgi) | Done |
