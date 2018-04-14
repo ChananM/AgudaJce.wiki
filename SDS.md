@@ -91,7 +91,7 @@ The diagram show what the user can do in the app:
 
 ### Non-functional Requirements
  - Photo Gallery will pull media from Facebook with Facebook's API
- - Push notifications will be based on native platform features instead web platform
+ - Push notifications will be based on native platform functionality instead web platform's
 ### Risk management
 
 The updated risk table can be found [here](https://github.com/ChananM/AgudaJce/wiki/Inception#risk-management)
