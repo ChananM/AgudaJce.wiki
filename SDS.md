@@ -77,22 +77,27 @@ The diagram show what the user can do in the app:
 - use the app as admin and edit the data
 - use as normal user to get data and notifications
  
-## Persistence
+## Data and General design
+
+### Data management
 
 - The application's data and and items will be stored in a database placed at firebase.
-- When the device is connected the data base synchronizes the local data changes in real time.
+- When the device is connected the database synchronizes the local data changes in real time.
 - The files that going to manage that:
   - firebaseCloudFuncs (for admin)
   - fcmProvider (for notifications)
   - dbProvider (for data sync in real-time)
 
-## Non-functional Requirements
+### Non-functional Requirements
 
-## Risk Managment
+### Risk management
 
-## Initial Test Plan 
-1. Unit Tests:
-  - push updates:
+The updated risk table can be found [here](../Inception#risk-management)
+
+### Initial Test Plan
+
+#### Unit Tests
+  - Push updates:
 Updates will be uploaded to the app and we'll check for Push notifications across all devices. 
 The test will be a manual check by one of the team members.
 The test frequency will be performed after any code changes and updates to the operating system.
@@ -101,7 +106,7 @@ Enter different questions and check that the system finds correct answers.
 Development of an automated test that feeds random questions from a database of questions and checking the correctness of the answers.
 The test frequency will be done after each relevant code change.
 
-2. Integration Testing:
+#### Integration Testing
   - Calendar:
 Check that the event was added to the student's personal calendar.
 Manual review that adds an event to the app and checks that the event has been added to the different calendars.
@@ -111,8 +116,8 @@ Checking the synchronization between the gallery of the Aguda on Facebook and th
 A manual check to see if there was syncing after each album upload.
 The test frequency will be done after each relevant code change.
 
-3. Usability:
-after any visual/desing changes the app will be showed to all Aguda members to get their opinion as regular users and get feedbacks.
+#### Usability
+After any visual/desing changes the app will be showed to all Aguda members to get their opinion as regular users and get feedbacks.
 
-4. Bug Tracking:
-each team member will be responsible of his part in the app, and every bug will be handle by him (with help from all the team).
+#### Bug Tracking
+Each team member will be responsible of his part in the app, and every bug will be handle by him (with help from all the team).
