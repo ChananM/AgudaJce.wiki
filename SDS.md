@@ -82,6 +82,7 @@ The diagram show what the user can do in the app:
 ### Data management
 
 - The application's data and and items will be stored in a database placed at firebase.
+  Data will be stored in non-SQL database with Collection-Document schema.
 - When the device is connected the database synchronizes the local data changes in real time.
 - The files that going to manage that:
   - firebaseCloudFuncs (for admin)
@@ -89,7 +90,8 @@ The diagram show what the user can do in the app:
   - dbProvider (for data sync in real-time)
 
 ### Non-functional Requirements
-
+ - Photo Gallery will pull media from Facebook with Facebook's API
+ - Push notifications will be based on native platform features instead web platform
 ### Risk management
 
 The updated risk table can be found [here](https://github.com/ChananM/AgudaJce/wiki/Inception#risk-management)
