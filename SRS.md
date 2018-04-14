@@ -38,4 +38,4 @@ When developing the prototype we recognized several risks that were handled or w
 | Integrate Webcal and Caldav protocols | [Eliyah Weinberg](https://github.com/eliyahweinberg) | Planned |
 | Integrate Facebook API | [Daniel Lifshitz](https://github.com/danielifshitz) | Planned |
 | Create admin panel prototype | [Lior Vaknin](https://github.com/liorva) | [Done](https://agudajce-2018.firebaseapp.com/#/adminpanel)|
-| Write SDS Document | [Everyone](../team) | [Done](../SDS)|
+| Write SDS Document | [Everyone](https://github.com/ChananM/AgudaJce/wiki/Team) | [Done](https://github.com/ChananM/AgudaJce/wiki/SDS)|
