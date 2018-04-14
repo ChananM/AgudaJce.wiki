@@ -26,7 +26,7 @@ This document will describe in detail the software architecture and design of ou
 |FAQ|Provide a frequently asked questioned segment in the application|High number of repetitive questions directed at the organization, causing major time loss|
 |Contact page|Provide contact information and a built-in contact system|Disconnection between the organization and its user base|
 
-<span>*</span> Please refer to the project [SRS document](../SRS) for information on the project purpose
+<span>*</span> Please refer to the project [SRS document](https://github.com/ChananM/AgudaJce/wiki/SRS) for information on the project purpose
 
 ## Design Diagrams
 
