@@ -34,4 +34,4 @@ Relevant docs. diagrams
 
 ## Next Iteration Planning
 
-Link to [Iter1-MVP-AgudaApp](../../wiki/iter1-mvp) page
+Link to [Iter1-MVP-AgudaApp](../../AgudaJce/wiki/Iter1-MVP) page
