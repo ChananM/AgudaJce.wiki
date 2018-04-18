@@ -19,4 +19,6 @@ Found a bug? Want to suggest a new feature? Awesome!
 
 You can send a mail to agudajceapp@gmail.com
 
+Or open an issue for us [here on github](https://github.com/ChananM/AgudaJce/issues/new)
+
 Or hit us up on our [Gitter chatroom](https://gitter.im/jce-il/AgudaJce)
