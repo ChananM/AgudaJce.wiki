@@ -2,16 +2,16 @@
 
 ## Content
 
-- Iteration Goals
-- Team Roles
-- Task Management
-  - Issues and boards
-  - Total estimation
-- Prototype
-- Documentation
-  - Meeting summaries
-  - Retrospective
-  - Next Iteration Planning
+- [Iteration Goals](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#iteration-goals)
+- [Team Roles](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#team-roles)
+- [Task Management](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#task-management)
+  - [Issues and boards](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#issues-and-boards)
+  - [Total estimation](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#total-estimation)
+- [Prototype](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#prototype)
+- [Documentation](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#documentation)
+  - [Meeting summaries](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#meeting-summaries)
+  - [Retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#retrospective)
+  - [Next Iteration Planning](https://github.com/ChananM/AgudaJce/wiki/Iter0-ZFR#next-iteration-planning)
 
 ## Iteration Goals
 
