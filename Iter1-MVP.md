@@ -67,7 +67,11 @@ A meeting was held with the organization representative and the following notes 
 
 ### Retrospective
 
-The project progress is well beyond initial planning and the tasks are finished within the given timeframe, so in retrospective there are no comments to be made regarding issues that weren't dealt with properly
+The project progress is well beyond initial planning and the tasks are finished within the given timeframe, so in retrospective there are no comments to be made regarding issues that weren't dealt with properly or blockers along the interation
+
+### Code
+
+Code review is shared across team members both verbally and on each issue (if needed), any remark that was made during the iteration on the quality of the code can be tracked in the [iteration issues](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#issues-and-boards)
 
 ### Next Iteration Planning
 
