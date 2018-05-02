@@ -71,4 +71,4 @@ The project progress is well beyond initial planning and the tasks are finished 
 
 ### Next Iteration Planning
 
-The second iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP)
+The second iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version)
