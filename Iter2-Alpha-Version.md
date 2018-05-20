@@ -77,4 +77,4 @@ Code review is shared across team members both verbally and on each issue (if ne
 
 ### Next Iteration Planning
 
-The third iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version)
+The third iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)
