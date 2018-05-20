@@ -21,8 +21,8 @@ This iteration is intended to create the Alpha version of the product - which me
 - Add ticket purchase link to required events in the calendar
 - Add a full article page to each home story card
 - Various security and design tweaks across the application
-- ~~Add Facebook API integration to the gallery~~
-- ~~Fill the information tab with the needed information~~
+- ~~Add Facebook API integration to the gallery~~ Delayed to the next iteration
+- ~~Fill the information tab with the needed information~~ Delayed to the next iteration
 
 ## Team Roles
 
