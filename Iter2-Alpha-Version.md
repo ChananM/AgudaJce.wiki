@@ -1,4 +1,4 @@
-# Iteration 1 - Minimal viable product
+# Iteration 2 - Alpha Version
 
 ## Content
 
