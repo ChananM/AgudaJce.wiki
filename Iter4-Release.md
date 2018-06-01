@@ -1,0 +1,1 @@
+All the iteration planned tasks and issues can be found [here](https://github.com/ChananM/AgudaJce/milestone/8)
