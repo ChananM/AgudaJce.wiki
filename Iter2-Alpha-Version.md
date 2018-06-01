@@ -2,16 +2,16 @@
 
 ## Content
 
-- [Iteration Goals](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#iteration-goals)
-- [Team Roles](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#team-roles)
-- [Task Management](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#task-management)
-  - [Issues and boards](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#issues-and-boards)
-  - [Total estimation](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#total-estimation)
-- [Product Review Summary](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#product-review-summary)
-- [Documentation](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#documentation)
-  - [Meeting summary](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#meeting-summary)
-  - [Retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#retrospective)
-  - [Next Iteration Planning](https://github.com/ChananM/AgudaJce/wiki/Iter1-MVP#next-iteration-planning)
+- [Iteration Goals](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#iteration-goals)
+- [Team Roles](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#team-roles)
+- [Task Management](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#task-management)
+  - [Issues and boards](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#issues-and-boards)
+  - [Total estimation](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#total-estimation)
+- [Product Review Summary](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#product-review-summary)
+- [Documentation](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#documentation)
+  - [Meeting summary](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#meeting-summary)
+  - [Retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#retrospective)
+  - [Next Iteration Planning](https://github.com/ChananM/AgudaJce/wiki/Iter2-Alpha-Version#next-iteration-planning)
 
 ## Iteration Goals
 
