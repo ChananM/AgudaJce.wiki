@@ -1,4 +1,4 @@
-# Iteration 2 - Alpha Version
+# Iteration 3 - Beta Version
 
 ## Content
 
@@ -72,4 +72,4 @@ Code review is shared across team members both verbally and on each issue (if ne
 
 ### Next Iteration Planning
 
-The forth iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter3-Beta-Version)
+The forth iteration planning can be found [here](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release)
