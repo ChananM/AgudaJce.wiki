@@ -60,7 +60,12 @@ The product can be seen in our [live deployment](https://agudajce-2018.firebasea
 
 ### Meeting Summary
 
-A meeting was not held with the organization due to limitation in the organization availability, and therefor this segment will be updated when a meeting will be held as soon as possible
+The organization was very satisfied with the Beta version of the product and the publication to the app stores of the platforms was discussed and approved to be within a week of the meeting.
+Some minor fixes were brought up for the final Beta version:
+- Add a notification push for each event that is added to the application
+- Update the FAQ page with relevant information
+- Update relevant information in the departments page
+- Finish the mail link for all department pages
 
 ### Retrospective
 
