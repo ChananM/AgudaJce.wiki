@@ -1,6 +1,6 @@
-# Iteration 3 - Beta Version
+# Iteration 4 - Release Version
 
-## Content
+## Iteration Content
 
 - [Iteration Goals](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#iteration-goals)
 - [Team Roles](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#team-roles)
@@ -12,6 +12,16 @@
   - [Meeting summary](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#meeting-summary)
   - [Retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#retrospective)
   - [Next Iteration Planning](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#next-iteration-planning)
+
+## project summary
+
+- [Delivery](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Delivery)
+- [Lessons and conclusions](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Lessons-and-conclusions)
+  - [Project-wide retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Project-wide-retrospective)
+  - [Security](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Security)
+  - [Work process](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Work-process)
+- [Testing](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Testing)
+- [Team values perspective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Team-values-perspective)
 
 ## Iteration Goals
 
@@ -67,3 +77,38 @@ The iteration generally didn't require any big code changes and the team was pas
 ### Code
 
 Code review is shared across team members both verbally and on each issue (if needed), any remark that was made during the iteration on the quality of the code can be tracked in the [iteration issues](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#issues-and-boards)
+
+# Project summary
+
+## Delivery
+
+The product will be delivered in two forms:
+1. The actual product will be delivered as an [in store application](https://play.google.com/store/apps/details?id=jce.aguda.teamcal)
+2. The code and comprehensive documentation will be delivered in this GitHub repository
+
+## Lessons and conclusions
+
+### Project-wide retrospective
+In this project, the team learned a few lessons to implement further in life in other projects and in work environments
+
+1. Solutions found in contradiction to the project director can be better than solutions provided by the director, and the team should always rely on their own intuitions as the actual developers.
+2. Limitation should always be presented to the organization at each meeting since as non-developers the client usually doesn't understand the difficulties present to the team 
+3. Documentation is important only to a point at which no one will need it. The project documents should always be concise and accurate to the nature of their purpose.
+
+Overall, the project worked very well and communicatios both inside the team and with the organization were good. The code was written professionally and the product was delivered with high standards. Improvements could have been made by including all the team members in even minor decisions for comprehensive feedback. Challenges were encountered in the form of external services integration such as Facebook and Firebase, but all challenges were consequentially resolved. The [risk management table](https://github.com/ChananM/AgudaJce/wiki/Inception#risk-management) was accurate from the start and due to the risks being thought for the difficulties made by them were easier to handle. Tools such as Ionic and VS Code were very helpful for the ongoing development of the product. Work with the client was very productive and each meeting led to major improvements in the product. At this point, no further support for the product has been discussed.
+
+### Security
+
+Security concerns in the product were addressed by the team. for examples, security breaches in the admin panel were resolved and now editing the information is impossible for fake users by a server-side checkup. Also the Facebook API key for the gallery page is hidden in the server side and cannot be accessed for harmful operations.
+
+### Work process
+
+The work process through the project was done in Agile. each iteration was 2 weeks and a meeting with the client was held at the end of each iteration. Commits were done to master branch to avoid big merges across the team and because of that some extreme programming principles were applied in the way of continuous integrations and frequent commits. This work process was perfect for the team n the way that it both set a boundary for features development time and gave us a feedback from the client every two weeks.
+
+## Testing
+
+A full iteration was devoted for testing to make sure the product is delivered in the best form. Since two members of the team work in the industry as Automation Engineers and one member as an Embeded Developer testing was considered a crucial part of the development process and therefor was dedicated a full iteration. Testing was done both internally and externally as a Beta phase for the product.
+
+## Team values perspective
+
+The values of full communication among the team members were applied throughout the entire development process. Though some discussions should have been made more openly and grudges among the team should have not been bottled to the point of frustration the overall team work was done in a good respective way.
