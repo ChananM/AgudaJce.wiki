@@ -11,17 +11,16 @@
 - [Documentation](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#documentation)
   - [Meeting summary](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#meeting-summary)
   - [Retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#retrospective)
-  - [Next Iteration Planning](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#next-iteration-planning)
 
 ## project summary
 
-- [Delivery](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Delivery)
-- [Lessons and conclusions](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Lessons-and-conclusions)
-  - [Project-wide retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Project-wide-retrospective)
-  - [Security](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Security)
-  - [Work process](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Work-process)
-- [Testing](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Testing)
-- [Team values perspective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#Team-values-perspective)
+- [Delivery](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#delivery)
+- [Lessons and conclusions](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#lessons-and-conclusions)
+  - [Project-wide retrospective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#project-wide-retrospective)
+  - [Security](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#security)
+  - [Work process](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#work-process)
+- [Testing](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#testing)
+- [Team values perspective](https://github.com/ChananM/AgudaJce/wiki/Iter4-Release#team-values-perspective)
 
 ## Iteration Goals
 
