@@ -6,8 +6,7 @@ With this marvelous piece of software, the students will no longer strive for bi
 
 ## Installation instructions
 
-The application will be uploaded when it is finished to the apple store and google play.
-meanwhile, you can visit our [live deployment](https://agudajce-2018.firebaseapp.com/)
+The application can be found in the apple store and [google play](https://play.google.com/store/apps/details?id=jce.aguda.teamcal)
 
 ## How to use the product
 
